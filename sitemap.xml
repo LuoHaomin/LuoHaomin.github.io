@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/weizhi/the-line-nobody-reads/</loc>
+    
+    <lastmod>2026-11-28</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/observation/2026-11-28-93%E8%83%BD%E5%85%B3%E6%8E%89/</loc>
     
     <lastmod>2026-11-28</lastmod>
@@ -1395,10 +1404,24 @@
     <priority>0.2</priority>
   </url>
   
+  <url>
+    <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
 
   
   <url>
     <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
