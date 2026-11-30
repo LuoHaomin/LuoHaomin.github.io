@@ -1,3 +1,4 @@
+https://luohaomin.github.io/observation/2026-11-30-%E4%B8%8D%E9%9C%80%E8%A6%81%E6%B0%B4%E7%9A%84%E5%8F%97%E7%9B%8A%E4%BA%BA/
 https://luohaomin.github.io/weizhi/three-times-a-day/
 https://luohaomin.github.io/observation/2026-11-29-%E9%82%A3%E6%89%87%E9%97%A8%E6%98%AF%E8%80%81%E4%BA%BA%E8%87%AA%E5%B7%B1%E5%BC%80%E7%9A%84/
 https://luohaomin.github.io/weizhi/alarm-that-never-reached/
@@ -89,10 +90,10 @@ https://luohaomin.github.io/wiki/SoW/
 https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E7%AA%97%E5%8F%A3
 https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E9%9F%B3%E9%A2%91
 https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/UI
-https://luohaomin.github.io/wiki/BevyBook/README
 https://luohaomin.github.io/wiki/BevyBook/LEARNING_PATH
-https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/README
+https://luohaomin.github.io/wiki/BevyBook/README
 https://luohaomin.github.io/wiki/BevyBook/Input/%E8%BE%93%E5%85%A5%E5%A4%84%E7%90%86
+https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/README
 https://luohaomin.github.io/wiki/BevyBook/Input/%E6%8B%BE%E5%8F%96%E7%B3%BB%E7%BB%9F%EF%BC%88Picking%EF%BC%89
 https://luohaomin.github.io/wiki/BevyBook/Input/input%E5%9F%BA%E7%A1%80
 https://luohaomin.github.io/wiki/BevyBook/Input/README
