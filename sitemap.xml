@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/observation/2026-12-08-%E8%BF%98%E6%B2%A1%E6%92%A4%E7%9A%84%E9%82%A3%E5%9B%9B%E4%B8%AA%E5%AD%97/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/weizhi/old-books-sweetest-molecule-is-innocent/</loc>
     
     <lastmod>2026-12-08</lastmod>
@@ -371,7 +380,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/High-fidelity%20and%20Fault-tolerant%20Teleportation%20of%20a%20Logical%20Qubit%20using%20Transversal%20Gates%20and%20Lattice%20Surgery%20on%20a%20Trapped-ion%20Quantum%20Computer</loc>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/Architecting%20Scalable%20Trapped%20Ion%20Quantum%20Computers%20using%20Surface%20Codes</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -380,7 +389,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/Architecting%20Scalable%20Trapped%20Ion%20Quantum%20Computers%20using%20Surface%20Codes</loc>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/High-fidelity%20and%20Fault-tolerant%20Teleportation%20of%20a%20Logical%20Qubit%20using%20Transversal%20Gates%20and%20Lattice%20Surgery%20on%20a%20Trapped-ion%20Quantum%20Computer</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -416,7 +425,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch12-%E5%A5%B3%E6%9D%83%E4%B8%BB%E4%B9%89%E7%96%97%E6%B3%95</loc>
+    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch11-%E9%80%89%E6%8B%A9%E7%90%86%E8%AE%BA%E5%92%8C%E7%8E%B0%E5%AE%9E%E7%96%97%E6%B3%95</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -425,7 +434,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch11-%E9%80%89%E6%8B%A9%E7%90%86%E8%AE%BA%E5%92%8C%E7%8E%B0%E5%AE%9E%E7%96%97%E6%B3%95</loc>
+    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch12-%E5%A5%B3%E6%9D%83%E4%B8%BB%E4%B9%89%E7%96%97%E6%B3%95</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -515,7 +524,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch02-%E5%92%A8%E8%AF%A2%E5%B8%88%E6%98%AF%E4%B8%AA%E4%BD%93%E4%B9%9F%E6%98%AF%E4%B8%93%E5%AE%B6</loc>
+    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch01-%E7%BB%AA%E8%AE%BA%E5%92%8C%E6%A6%82%E8%BF%B0</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -524,7 +533,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch01-%E7%BB%AA%E8%AE%BA%E5%92%8C%E6%A6%82%E8%BF%B0</loc>
+    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch02-%E5%92%A8%E8%AF%A2%E5%B8%88%E6%98%AF%E4%B8%AA%E4%BD%93%E4%B9%9F%E6%98%AF%E4%B8%93%E5%AE%B6</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -875,7 +884,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/TrickTrade/</loc>
+    <loc>https://luohaomin.github.io/wiki/TrickTrade/getting-started</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -884,7 +893,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/TrickTrade/getting-started</loc>
+    <loc>https://luohaomin.github.io/wiki/TrickTrade/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1262,7 +1271,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Advanced/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B8%B2%E6%9F%93</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Advanced/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1271,7 +1280,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Advanced/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Advanced/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B8%B2%E6%9F%93</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1478,7 +1487,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%BD%BF%E7%94%A8%E9%80%9F%E6%9F%A5%E8%A1%A8/</loc>
+    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%B8%BB%E9%A2%98-stellar/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1487,7 +1496,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%B8%BB%E9%A2%98-stellar/</loc>
+    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%BD%BF%E7%94%A8%E9%80%9F%E6%9F%A5%E8%A1%A8/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1533,14 +1542,14 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
+    <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
+    <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1549,14 +1558,14 @@
 
   
   <url>
-    <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
+    <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
+    <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
