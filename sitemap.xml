@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/weizhi/mpemba-sandpaper-beaker/</loc>
+    
+    <lastmod>2026-12-09</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/observation/2026-12-08-%E8%BF%98%E6%B2%A1%E6%92%A4%E7%9A%84%E9%82%A3%E5%9B%9B%E4%B8%AA%E5%AD%97/</loc>
     
     <lastmod>2026-12-08</lastmod>
@@ -1507,7 +1516,7 @@
 
   <url>
     <loc>https://luohaomin.github.io/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -1515,42 +1524,42 @@
   
   <url>
     <loc>https://luohaomin.github.io/tags/Hexo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E4%B8%BB%E9%A2%98/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E6%95%99%E7%A8%8B/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E5%A4%A7%E7%BA%B2/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -1559,14 +1568,14 @@
   
   <url>
     <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
