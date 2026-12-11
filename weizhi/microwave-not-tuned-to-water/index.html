@@ -1,0 +1,896 @@
+
+<!DOCTYPE html><html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="hexo-theme" content="https://github.com/xaoxuu/hexo-theme-stellar/tree/1.33.1" theme-name="Stellar" theme-version="1.33.1">
+  
+  
+  <meta name="generator" content="Hexo 8.0.0">
+  <meta http-equiv='x-dns-prefetch-control' content='on' />
+  
+  <meta name="renderer" content="webkit">
+  <meta name="force-rendering" content="webkit">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+  <meta name="HandheldFriendly" content="True" >
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000">
+  <meta name="theme-color" content="#f9fafb">
+  <title>微波炉没调到水的频率 - LHM's Blog</title>
+
+  
+    <meta name="description" content="微波炉热得不匀，你大概替它找过理由：没转到位置，碗太厚，汤太稠。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="微波炉没调到水的频率">
+<meta property="og:url" content="https://luohaomin.github.io/weizhi/microwave-not-tuned-to-water/">
+<meta property="og:site_name" content="LHM&#39;s Blog">
+<meta property="og:description" content="微波炉热得不匀，你大概替它找过理由：没转到位置，碗太厚，汤太稠。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="solar:star-ring-bold-duotone">
+<meta property="article:published_time" content="2026-12-11T13:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-11T11:43:57.266Z">
+<meta property="article:author" content="LuoHaomin">
+<meta property="article:tag" content="见微知著">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="solar:star-ring-bold-duotone">
+  
+  
+  
+  <meta name="keywords" content="见微知著">
+
+  <!-- feed -->
+  
+    <link rel="alternate" href="/atom.xml" title="LHM's Blog" type="application/atom+xml">
+  
+
+  <link rel="stylesheet" href="/css/main.css?v=1.33.1">
+
+
+  
+    <link rel="shortcut icon" href="/image/Logo.jpg">
+  
+
+  
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"LuoHaomin","sameAs":[],"image":"solar:star-ring-bold-duotone"},"dateCreated":"2026-12-11T21:00:00+08:00","dateModified":"2026-12-11T19:43:57+08:00","datePublished":"2026-12-11T21:00:00+08:00","description":"","headline":"微波炉没调到水的频率","mainEntityOfPage":{"@type":"WebPage","@id":"https://luohaomin.github.io/weizhi/microwave-not-tuned-to-water/"},"publisher":{"@type":"Organization","name":"LuoHaomin","sameAs":[],"image":"solar:star-ring-bold-duotone","logo":{"@type":"ImageObject","url":"solar:star-ring-bold-duotone"}},"url":"https://luohaomin.github.io/weizhi/microwave-not-tuned-to-water/","keywords":"见微知著","image":[]}</script>
+  
+</head>
+<body>
+
+<div class="l_body content" id="start" layout="post" type="tech" ><aside class="l_left"><div class="sidebg"></div><div class="leftbar-container">
+
+
+<header class="header"><div class="logo-wrap"><a class="avatar" href="/about/"><div class="bg" style="opacity:0;background-image:url(https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/avatar/round/rainbow64@3x.webp);"></div><img no-lazy class="avatar" src="solar:star-ring-bold-duotone" onerror="javascript:this.classList.add('error');this.src='https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/2659360.svg';"></a><a class="title" href="/"><div class="main">LHM's Blog</div><div class="sub normal cap">一行字</div><div class="sub hover cap" style="opacity:0">A line of code</div></a></div></header>
+
+<div class="nav-area">
+
+<nav class="menu dis-select"><a class="nav-item active" title="博客" href="/" style="color:#1BCDFC"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M5.879 2.879C5 3.757 5 5.172 5 8v8c0 2.828 0 4.243.879 5.121C6.757 22 8.172 22 11 22h2c2.828 0 4.243 0 5.121-.879C19 20.243 19 18.828 19 16V8c0-2.828 0-4.243-.879-5.121C17.243 2 15.828 2 13 2h-2c-2.828 0-4.243 0-5.121.879M8.25 17a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1-.75-.75M9 12.25a.75.75 0 0 0 0 1.5h6a.75.75 0 0 0 0-1.5zM8.25 9A.75.75 0 0 1 9 8.25h6a.75.75 0 0 1 0 1.5H9A.75.75 0 0 1 8.25 9" clip-rule="evenodd"/><path fill="currentColor" d="M5.235 4.058C5 4.941 5 6.177 5 8v8c0 1.823 0 3.058.235 3.942L5 19.924c-.975-.096-1.631-.313-2.121-.803C2 18.243 2 16.828 2 14v-4c0-2.829 0-4.243.879-5.121c.49-.49 1.146-.707 2.121-.803zm13.53 15.884C19 19.058 19 17.822 19 16V8c0-1.823 0-3.059-.235-3.942l.235.018c.975.096 1.631.313 2.121.803C22 5.757 22 7.17 22 9.999v4c0 2.83 0 4.243-.879 5.122c-.49.49-1.146.707-2.121.803z" opacity=".5"/></svg></a><a class="nav-item" title="观察" href="/categories/%E8%A7%82%E5%AF%9F/" style="color:#FF5252"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="currentColor" d="M20 12a8 8 0 1 1-16 0a8 8 0 0 1 16 0" opacity=".5"/><path fill="currentColor" d="M17.712 5.453c1.047-.193 2.006-.259 2.797-.152c.77.103 1.536.393 1.956 1.064c.446.714.312 1.542-.012 2.258c-.33.728-.918 1.499-1.672 2.268c-1.516 1.547-3.836 3.226-6.597 4.697c-2.763 1.472-5.495 2.484-7.694 2.92c-1.095.217-2.098.299-2.923.201c-.8-.095-1.6-.383-2.032-1.075c-.47-.752-.296-1.63.07-2.379c.375-.768 1.032-1.586 1.872-2.403L4 12.416c0 .219.083.71.168 1.146c.045.23.09.444.123.596c-.652.666-1.098 1.263-1.339 1.756c-.277.567-.208.825-.145.925c.072.116.305.305.937.38c.609.073 1.44.018 2.455-.183c2.02-.4 4.613-1.351 7.28-2.772c2.667-1.42 4.85-3.015 6.23-4.423c.694-.707 1.15-1.334 1.377-1.836c.233-.515.167-.75.107-.844c-.07-.112-.289-.294-.883-.374c-.542-.072-1.272-.041-2.163.112L16.87 5.656c.338-.101.658-.17.842-.203"/></svg></a><a class="nav-item" title="见微知著" href="/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/" style="color:#7C4DFF">solar:magnifer-zoom-in-bold-duotone</a><a class="nav-item" title="文档" href="/wiki/" style="color:#00FF7F"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M4 4.69434V18.6943C4 20.3512 5.34315 21.6943 7 21.6943H17C18.6569 21.6943 20 20.3512 20 18.6943V8.69434C20 7.03748 18.6569 5.69434 17 5.69434H5C4.44772 5.69434 4 5.24662 4 4.69434ZM7.25 11.6943C7.25 11.2801 7.58579 10.9443 8 10.9443H16C16.4142 10.9443 16.75 11.2801 16.75 11.6943C16.75 12.1085 16.4142 12.4443 16 12.4443H8C7.58579 12.4443 7.25 12.1085 7.25 11.6943ZM7.25 15.1943C7.25 14.7801 7.58579 14.4443 8 14.4443H13.5C13.9142 14.4443 14.25 14.7801 14.25 15.1943C14.25 15.6085 13.9142 15.9443 13.5 15.9443H8C7.58579 15.9443 7.25 15.6085 7.25 15.1943Z" fill="currentColor"></path><path opacity="0.5" d="M18 4.00038V5.86504C17.6872 5.75449 17.3506 5.69434 17 5.69434H5C4.44772 5.69434 4 5.24662 4 4.69434V4.62329C4 4.09027 4.39193 3.63837 4.91959 3.56299L15.7172 2.02048C16.922 1.84835 18 2.78328 18 4.00038Z" fill="currentColor"></path></svg></a><a class="nav-item" title="笔记" href="/notebooks/" style="color:#FA6400"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M14.25 4.48v3.057c0 .111 0 .27.02.406a.936.936 0 0 0 .445.683a.96.96 0 0 0 .783.072c.13-.04.272-.108.378-.159L17 8.005l1.124.534c.106.05.248.119.378.16a.958.958 0 0 0 .783-.073a.936.936 0 0 0 .444-.683c.021-.136.021-.295.021-.406V3.031c.113-.005.224-.01.332-.013C21.154 2.98 22 3.86 22 4.933v11.21c0 1.112-.906 2.01-2.015 2.08c-.97.06-2.108.179-2.985.41c-1.082.286-1.99 1.068-3.373 1.436c-.626.167-1.324.257-1.627.323V5.174c.32-.079 1.382-.203 1.674-.371c.184-.107.377-.216.576-.323m5.478 8.338a.75.75 0 0 1-.546.91l-4 1a.75.75 0 0 1-.364-1.456l4-1a.75.75 0 0 1 .91.546" clip-rule="evenodd"/><path fill="currentColor" d="M18.25 3.151c-.62.073-1.23.18-1.75.336a8.2 8.2 0 0 0-.75.27v3.182l.75-.356l.008-.005a1.13 1.13 0 0 1 .492-.13c.047 0 .094.004.138.01c.175.029.315.1.354.12l.009.005l.749.356V3.647z"/><path fill="currentColor" d="M12 5.214c-.334-.064-1.057-.161-1.718-.339C8.938 4.515 8.05 3.765 7 3.487c-.887-.234-2.041-.352-3.018-.412C2.886 3.007 2 3.9 2 4.998v11.146c0 1.11.906 2.01 2.015 2.079c.97.06 2.108.179 2.985.41c.486.129 1.216.431 1.873.726c1.005.451 2.052.797 3.127 1.034z" opacity=".5"/><path fill="currentColor" d="M4.273 12.818a.75.75 0 0 1 .91-.545l4 1a.75.75 0 1 1-.365 1.455l-4-1a.75.75 0 0 1-.545-.91m.909-4.545a.75.75 0 1 0-.364 1.455l4 1a.75.75 0 0 0 .364-1.455z"/></svg></a><a class="nav-item" title="关于" href="/about/" style="color:#FF1493"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.2915 4.78559C4.78799 5.52306 3.03694 7.79713 3.00057 10.4163C3 10.4574 3 10.5036 3 10.596V12.9192C3.10197 12.9191 3.2056 12.9398 3.30479 12.9835C8.84065 15.4273 15.1597 15.4273 20.6956 12.9835C20.7947 12.9398 20.8982 12.9191 21 12.9192V10.596C21 10.5036 21 10.4574 20.9994 10.4163C20.9631 7.79714 19.212 5.52309 16.7085 4.7856C16.4308 4.69458 15.5892 4.53187 15.2032 4.46189C13.0832 4.10174 10.9169 4.10173 8.79689 4.46188C8.39226 4.53846 7.52471 4.71042 7.2915 4.78559ZM10 11.9259C9.58579 11.9259 9.25 12.2594 9.25 12.6708C9.25 13.0823 9.58579 13.4158 10 13.4158H14C14.4142 13.4158 14.75 13.0823 14.75 12.6708C14.75 12.2594 14.4142 11.9259 14 11.9259H10Z" fill="currentColor"></path><path opacity="0.5" d="M8.87313 3.99175C9.17888 3.11649 10.0165 2.48989 10.9995 2.48989H12.9995C13.9826 2.48989 14.8202 3.11649 15.1259 3.99175C15.1714 4.12188 15.1935 4.27205 15.2027 4.46183C15.5887 4.53181 16.4303 4.69453 16.7081 4.78555V4.72453C16.7081 4.38601 16.6965 3.94261 16.5431 3.50336C16.0344 2.04714 14.641 1 12.9995 1H10.9995C9.35804 1 7.96471 2.04714 7.45601 3.50336C7.30256 3.94261 7.29102 4.38601 7.29102 4.72453V4.78553C7.52422 4.71037 8.39178 4.53841 8.7964 4.46182C8.80554 4.27205 8.82767 4.12188 8.87313 3.99175Z" fill="currentColor"></path><path opacity="0.5" d="M21 14.4767C20.1 14.8586 19.1814 15.1807 18.2502 15.443V16.6438C18.2502 17.0552 17.9144 17.3888 17.5002 17.3888C17.086 17.3888 16.7502 17.0552 16.7502 16.6438V15.8117C12.1726 16.7753 7.36827 16.3302 3 14.4766V16.0229C3 18.1266 4.47101 19.948 6.53853 20.4043C10.1356 21.1983 13.8644 21.1983 17.4615 20.4043C19.529 19.948 21 18.1266 21 16.0229V14.4767Z" fill="currentColor"></path></svg></a></nav>
+</div>
+<div class="widgets">
+<div class="search-wrapper" id="search-wrapper"><form class="search-form"><a class="search-button" onclick="document.getElementById(&quot;search-input&quot;).focus();"><svg t="1705074644177" viewBox="0 0 1025 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="1560" width="200" height="200"><path d="M1008.839137 935.96571L792.364903 719.491476a56.783488 56.783488 0 0 0-80.152866 0 358.53545 358.53545 0 1 1 100.857314-335.166073 362.840335 362.840335 0 0 1-3.689902 170.145468 51.248635 51.248635 0 1 0 99.217358 26.444296 462.057693 462.057693 0 1 0-158.255785 242.303546l185.930047 185.725053a51.248635 51.248635 0 0 0 72.568068 0 51.248635 51.248635 0 0 0 0-72.978056z" p-id="1561"></path><path d="M616.479587 615.969233a50.428657 50.428657 0 0 0-61.498362-5.534852 174.655348 174.655348 0 0 1-177.525271 3.484907 49.403684 49.403684 0 0 0-58.833433 6.76482l-3.074918 2.869923a49.403684 49.403684 0 0 0 8.609771 78.10292 277.767601 277.767601 0 0 0 286.992355-5.739847 49.403684 49.403684 0 0 0 8.404776-76.667958z" p-id="1562"></path></svg></a><input type="text" class="search-input" id="search-input" placeholder="站内搜索"></form><div id="search-result"></div><div class="search-no-result">没有找到内容！</div></div>
+
+
+
+<widget class="widget-wrapper recent post-list"><div class="widget-header dis-select"><span class="name">最近更新</span></div><div class="widget-body fs14"><a class="item title" href="/weizhi/microwave-not-tuned-to-water/"><span class="title">微波炉没调到水的频率</span></a><a class="item title" href="/observation/2026-12-10-%E9%82%A3128%E4%B8%AA%E4%BA%BA%E6%B2%A1%E6%9C%89%E5%87%BA%E7%8E%B0/"><span class="title">那 128 个人没有出现</span></a><a class="item title" href="/weizhi/feet-dont-look-on-stairs/"><span class="title">你的脚上楼时不看路</span></a><a class="item title" href="/observation/2026-12-09-%E8%BF%99%E9%81%93%E9%92%88%E6%89%8E%E4%BA%86%E5%85%AD%E5%B9%B4/"><span class="title">这道针扎了六年</span></a><a class="item title" href="/weizhi/mpemba-sandpaper-beaker/"><span class="title">先结冰的那杯热水，是作弊赢的</span></a><a class="item title" href="/observation/2026-12-08-%E8%BF%98%E6%B2%A1%E6%92%A4%E7%9A%84%E9%82%A3%E5%9B%9B%E4%B8%AA%E5%AD%97/"><span class="title">还没撤的那四个字</span></a><a class="item title" href="/weizhi/old-books-sweetest-molecule-is-innocent/"><span class="title">旧书最香的那个分子是无辜的</span></a><a class="item title" href="/observation/2026-12-07-%E8%BF%98%E5%9C%A8%E6%B6%A8%E7%9A%84%E9%82%A3%E4%B8%AA%E6%95%B0/"><span class="title">还在涨的那个数</span></a><a class="item title" href="/weizhi/ice-slippery-without-water/"><span class="title">冰在零下三十度还是滑的</span></a><a class="item title" href="/weizhi/why-pencils-are-hexagonal/"><span class="title">铅笔为什么是六角</span></a></div></widget>
+</div>
+
+</div></aside><div class="l_main" id="main">
+
+
+
+
+
+<div class="article banner top">
+  <div class="content">
+    <div class="top bread-nav footnote"><div class="left"><div class="flex-row" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
+<span class="sep"></span><a class="cap breadcrumb" href="/">文章</a><span class="sep"></span><a class="cap breadcrumb-link" href="/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/">见微知著</a></div>
+<div class="flex-row" id="post-meta"><span class="text created">发布于：<time datetime="2026-12-11T13:00:00.000Z">2026-12-11</time></span><span class="sep updated"></span><span class="text updated">更新于：<time datetime="2026-12-11T11:43:57.266Z">2026-12-11</time></span></div></div></div>
+    
+    <div class="bottom only-title">
+      
+      <div class="text-area">
+        <h1 class="text title"><span>微波炉没调到水的频率</span></h1>
+        
+      </div>
+    </div>
+    
+  </div>
+  </div><article class="md-text content"><p>微波炉热得不匀，你大概替它找过理由：没转到位置，碗太厚，汤太稠。</p>
+<p>也大概听过一句更权威的解释：微波炉用 2.45 GHz，因为那是水分子的共振频率，水被摇热了。</p>
+<p>这句话要是成立，你家的微波炉根本不能用。</p>
+<h2 id="水在忙的不是共振"><a href="#水在忙的不是共振" class="headerlink" title="水在忙的不是共振"></a>水在忙的不是共振</h2><p>先说水到底在忙什么。</p>
+<p>1948 年，Collie、Hasted 和 Ritson 在三个相距很远的波长上测了纯水的介电常数与损耗角：10 厘米、3 厘米、1.25 厘米，也就是 3 GHz、10 GHz、24 GHz，正好跨过水最敏感的那一段（Proc. Phys. Soc. 60(2):145-160）。</p>
+<p>他们记下两件事。纯水严格服从 Debye 方程，只有一个弛豫时间；而水和重水的弛豫时间之比，与两者黏度之比定量吻合。作者由此写下：这两种液体里偶极子转向的机理，跟黏度的机理是同一件事。</p>
+<p>所以关键词不是「共振」，是「跟不上」。杯子里的水分子不是自由的，它被邻居用氢键拽着。外电场翻一次，它试着转身，转到一半被拖住，等它转过头来，电场已经翻到另一边去了。这口气没还回去，就变成了热——相位差就是热量本身。</p>
+<p>这条曲线的峰也不在 2.45 GHz。加拿大通信部 1973 年一份给雷达用的手册把水的弛豫频率列成表：0°C 是 8.51 GHz，20°C 是 15.76 GHz，40°C 是 27.0 GHz（Royer, CRC Report 1242，数据来自 Saxton 1952）。</p>
+<p>看出来了吗——峰还会随温度跑。而微波炉待在 2.45，离峰差着近一个数量级。</p>
+<p>至于「水的共振频率」这个说法，它不是凭空来的。气态的水分子确实有锐利的转动谱线，最灵的一条在 22.235080 GHz，卫星和地基辐射计就用它测大气湿度（ITU-R P.676 谱线表）。那是天上飘着、彼此不打扰的水蒸气，跟杯子里挤成一团的水不是一回事。</p>
+<h2 id="吸收得太好，就烧不透"><a href="#吸收得太好，就烧不透" class="headerlink" title="吸收得太好，就烧不透"></a>吸收得太好，就烧不透</h2><p>真正决定频率选择的，是另一件事：波要能走进去。</p>
+<p>食品工程里用「穿透深度」描述这件事——功率掉到表面 1&#x2F;e 的那一层有多厚。J. Food Sci. 那篇综述引的实测表（Tang 2005）给的是：20°C 蒸馏水 16.8 mm，自来水 12.5 mm，加了 1.8% 盐的土豆泥 9.0 mm，熟火腿只有 3.8 mm。</p>
+<p>我拿前面那套 Debye 参数自己算了一遍（公式：复折射率 n&#x3D;√(ε′−iε″)，功率 1&#x2F;e 深度 &#x3D;1&#x2F;(2·Im(2πfn&#x2F;c))）。用 20°C 纯水 ε′&#x3D;78.2、ε″&#x3D;10.3 代入，得 16.76 mm——和 Tang 表的 16.8 mm 对上了，说明这套算法可用。</p>
+<p>然后把频率从 2.45 GHz 挪到吸收峰 15.76 GHz，同一套参数、同一个公式：0.57 mm。</p>
+<p>半毫米。这才是那句话的真正意思：如果水在 2.45 GHz 真的「共振」，微波就走不进食物一厘米，全数能量砸在最外面一层。</p>
+<p>物理教师 Vollmer 在《Physics Education》上那篇讲微波炉的文章（2004, 39(1):74-81），有一节的小标题就叫「微波在水中的穿透深度：对所选频率的解释」。他写得很直白：要是选 20 GHz，能量吸在表面薄层里，等于把食物「烤」了一下，里面还是冷的。</p>
+<p>Royer 那份报告给了同一件事的另一个刻度：0°C 的水在 10 GHz 上，场强每米衰减约 5000 分贝。</p>
+<p>所以「水在 2.45 GHz 吸收得不够好」不是设计上的妥协，是它能用的前提。两件事都成立，就是互相别扭：要加热，水必须吃波；要吃透，水必须少吃一点。</p>
+<h2 id="那-2450-到底怎么来的"><a href="#那-2450-到底怎么来的" class="headerlink" title="那 2450 到底怎么来的"></a>那 2450 到底怎么来的</h2><p>不是算出来的，是抢下来的。</p>
+<p>Spencer 1945 年替雷神申请的那份专利（US 2,495,429）里，理由和「共振」一点关系都没有。他说前人用的频率不高，「例如不超过 50 兆周」，那种量级下要烧熟食物所需的能量大到没法实用；他改用「10 厘米左右或更短」的波长，因为这样一来波长和食物的平均尺寸相当，热在食物内部生成。通篇没有水的共振频率。</p>
+<p>再往下是频段本身。Hugh O’Brien 为了查这件事跑到马里兰的国家档案馆拍了一堆档案（why2point4.com，全部扫描件公开）：雷神要的是 2600–2700 兆周，最后拿到 2400–2500；它呈给 FCC 的选型依据列了三条，第一条就是<strong>热量在各种食物里能渗透多深</strong>，另外两条是磁控管的尺寸、以及谐波会落在哪儿。通用电气那时在做 1000 兆周附近的同类产品，希望 2400 这段留给 1200 的谐波用。</p>
+<p>时间紧得能看出来：1946 年 12 月两天听证，12 月 26 日《联邦法规》附录放出频段，12 月 30 日雷神就登报宣布 RadarRange。1947 年大西洋城的国际无线电会议上，美国代表替 2450 兆周要 ISM 身份，理由是「美国国内已有工作在这个频率上的短疗设备和一台电子灶具」，后者还打算装到跨洋轮船和飞机上。</p>
+<p>一个把全人类剩饭热了七十年的数字，源头是两家公司的排产表和一份来不及写完的技术说明。</p>
+<h2 id="冰把这件事推到极端"><a href="#冰把这件事推到极端" class="headerlink" title="冰把这件事推到极端"></a>冰把这件事推到极端</h2><p>「跟不上」有一个反差极大的版本：固态的水。</p>
+<p>冰的分子被晶格钉在位置上，几乎没有可以滞后的转向自由度。Vollmer 给的量级是：2.45 GHz 上冰的 ε″ 比液态水低三到四个数量级。</p>
+<p>实测更直观。内布拉斯加的 Chen 等人拿同轴探头量了两种食物模型：乳清蛋白凝胶冻在 −20°C 时，300 MHz 的波能吃进 7.5 米，3000 MHz 也还剩 154 mm；同一份东西热到 100°C，3000 MHz 只剩 6.6 mm。差二十多倍。</p>
+<p>纯冰还要更透。我按 Royer 汇编的冰川冰损耗角（−5°C、500 MHz 为 4.0×10⁻⁴）沿 Debye 高频尾部外推到 2.45 GHz，得 80 到 130 米；一家工业厂商的表在 −12°C 给的是 11 米。两份数差着一个数量级，而 Royer 自己也写明：150 MHz 以上冰的损耗角只有一个研究者的数据，两家在 10 GHz 附近还测得「显著不一致」。</p>
+<p>能确定的是方向：冰对 12 厘米的波近乎透明，水只肯让它走 8 毫米（0°C）。</p>
+<p>后果是每个用微波炉解冻的人都见过的：解冻到一半，碗里有几处已经烫手冒泡，旁边那坨还能当镇纸。食品工程管这叫热失控——只要有一小块先化，那一小块就把功率全抢走，越化越吸，越吸越热。</p>
+<p>所以「解冻挡」其实不是小功率，是断续：开一小会儿，停一大会儿，让热从化开的那点往外传。Vollmer 写明了这个做法，说明书上那句「每 2 分钟翻面静置」就是这个节奏。</p>
+<h2 id="两个顺手的小账"><a href="#两个顺手的小账" class="headerlink" title="两个顺手的小账"></a>两个顺手的小账</h2><p>热点是有固定间距的。腔里的波是驻波，节点相隔半个波长，12.24 厘米的波长就是 6.1 厘米。Vollmer 用热像仪拍过一张很干净的照片：一块涂了薄水膜的玻璃板，关掉转盘，800 W 走 15 秒——条纹清楚得能数出来。转盘不是装饰，它把食物来回搬进搬出这些点。</p>
+<p>纯水还是个自我限温的东西。温度一升，水的 ε″ 反而往下掉（我的算例里，2.45 GHz 从 20°C 的 11.4 掉到 40°C 的 6.1），穿透深度从 15 mm 涨到 27 mm。所以一杯清水很难被自己烧穿。汤就不一样了：盐给的离子电导损耗随温度上升，于是碗沿先滚、中心还温——你日常骂微波炉的那件事，主要是盐干的。</p>
+<p>对了，Wi-Fi 也住在这 100 MHz 里。有人拿频谱仪在炉门正前方 10 cm 测过（Sensors 2012），微波炉工作时的泄漏几乎铺满整段 ISM 频段，足以让同屋的无线设备丢包。热汤那两分钟网变慢，不是因为它俩「共振」，是一个在漏水，另一个正好在听。</p>
+<h2 id="停一下"><a href="#停一下" class="headerlink" title="停一下"></a>停一下</h2><p>所以下次看到「中心还是凉的」，不必怪它没对准。</p>
+<p>它对准的一直是另一件事：让波在水最不走心的那一段上，还能走进去十毫米。</p>
+<p>至于门上那张金属网，孔有一毫米左右，对 12.24 厘米的波来说就是一整块铁皮——你看得见里面的灯在亮，波却出不去。</p>
+<h2 id="材料来源"><a href="#材料来源" class="headerlink" title="材料来源"></a>材料来源</h2><ol>
+<li>C. H. Collie, J. B. Hasted, D. M. Ritson, “The Dielectric Properties of Water and Heavy Water”, <em>Proc. Phys. Soc.</em> 60(2):145-160 (1948)。10&#x2F;3&#x2F;1.25 cm 三点实测；摘要原文记「Debye 方程严格成立，只有一个弛豫时间」与「水与重水弛豫时间之比与黏度之比定量一致，说明转向机理即黏度机理」。DOI 10.1088&#x2F;0959-5309&#x2F;60&#x2F;2&#x2F;304。</li>
+<li>G. M. Royer, <em>The Dielectric Properties of Ice, Snow and Water at Microwave Frequencies…</em>, Communications Research Centre Report No. 1242, Ottawa, June 1973。水的 Debye 参数：εr0 用 Vidulich-Evans-Kay 经验式（0°C 87.91 &#x2F; 20°C 80.21 &#x2F; 40°C 73.18），εr∞&#x3D;4.9（Saxton），弛豫频率表（0°C 8.51、10°C 11.70、20°C 15.76、30°C 21.2、40°C 27.0、50°C 33.9 GHz）；「f&#x3D;10 GHz、T&#x3D;0°C 时水约 5000 dB&#x2F;m」；冰 εr′ 取 Cumming 的 3.15；表 3 为 Westphal 冰川冰（ρ&#x3D;0.868 g&#x2F;cm³）损耗角 ×10⁻⁴：−1°C 行 20.0 &#x2F; 10.8 &#x2F; 5.2，−5°C 行 14.4 &#x2F; 8.0 &#x2F; 4.0；Cumming 1952：雪中含水 0.3%（重量）即使损耗角升十倍。加拿大政府出版物馆公开 PDF。</li>
+<li>Michael Vollmer, “Physics of the microwave oven”, <em>Physics Education</em> 39(1):74-81 (2004)。DOI 10.1088&#x2F;0031-9120&#x2F;39&#x2F;1&#x2F;006。纯水 ε2 峰「约 20 GHz」且随温度下沉右移；「穿透深度与所选频率的解释」一节（20 GHz 会把能量吸在表层、里面仍冷）；冰的 ε2 比液态水低 3–4 个数量级；解冻挡&#x3D;短时通电加较长停置；门玻璃与灯泡腔覆金属网，「孔径远小于波长，故金属网等同于金属板」；腔体 29×29×19 cm、热像仪拍到水平模态条纹（薄水膜玻璃板、无转盘、800 W&#x2F;15 s）；磁控管 2.45 GHz、每次开机重复性 ±10 MHz。读自 SFU 课程资源站公开 PDF。</li>
+<li>J. Tang 的介电性质与穿透深度表（蒸馏水 20°C ε′78.2&#x2F;ε″10.3&#x2F;dp 16.8 mm；自来水 20°C ε′80.0&#x2F;ε″14.0&#x2F;dp 12.5 mm；915 MHz 下同一批水 dp 112–122 mm；熟火腿 3.8 mm；含盐 1.8% 土豆泥 20°C→80°C 为 9.0→5.6 mm），转引自 “Unlocking Potentials of Microwaves for Food Safety and Quality”, <em>J. Food Sci.</em> (2015), PMC4657497 表 3。</li>
+<li>Percy L. Spencer (Raytheon Manufacturing Co.), “Method of Treating Foodstuffs”, US Patent 2,495,429，申请 1945-10-08，授权 1950-01-24。原文：先前用途「not over 50 megacycles」→ 能量开销过大不可实用；改用「wave lengths of the order of 10 centimeters or less」，理由是波长与食物平均尺寸相当。读自 USPTO 公开 PDF。</li>
+<li>Hugh O’Brien, <em>Why 2.4GHz?</em>（why2point4.com，2013 年众筹查档，扫描件公开）：FCC Docket 7858（1946 年 9 月公告、12 月听证）、1946-12-26 CFR 附录放出 2.4 GHz、1946-12-30 雷神登报宣布 RadarRange、1947-05-08 规则通过（6 月 30 日生效）；雷神申 2600–2700 Mc 得 2400–2500，选型三条依据（热量渗透深度的食物实测、磁控管尺寸、谐波落点），GE 在 1000 Mc 附近并要求 2400 留给 1200 的谐波。</li>
+<li>ITU-R P.676 大气气体衰减建议书的谱线表（水汽 22.235080 GHz）；K 波段 22–31 GHz 通道用于反演湿度，见 <em>Atmos. Meas. Tech.</em> 19:4121 (2026) 引 Rosenkranz 1998。</li>
+<li>J. Chen, K. Pitchai, S. Birla, R. Gonzalez, D. Jones, J. Subbiah, “Temperature-dependent Dielectric and Thermal Properties of Whey Protein Gel and Mashed Potato”, <em>Transactions of the ASABE</em> 56(6):1457-1467 (2013), DOI 10.13031&#x2F;trans.56.10314。同轴探头 + 阻抗分析仪，−20°C 至 100°C、300–3000 MHz；正文原句：乳清蛋白凝胶 −20°C 时穿透深度由 7546 mm（300 MHz）降到 154 mm（3000 MHz），100°C 时由 12.7 mm 降到 6.6 mm；文章自述在 915 与 2450 MHz 另按温度 reporting。读自 Nebraska DigitalCommons 公开 PDF。</li>
+<li>微波炉泄漏对 2.4 GHz 无线链路的影响（实测：炉门正前方 10 cm 频谱采样，泄漏覆盖几乎整段 ISM，造成 802.15.4 丢包）：<em>Sensors</em> 2012, PMC3522981。</li>
+<li>本文所有穿透深度毫米数为我按第 2、4 条给出的参数自算（校验见「未获确认」第 3 条）。</li>
+</ol>
+<h2 id="未获确认的部分"><a href="#未获确认的部分" class="headerlink" title="未获确认的部分"></a>未获确认的部分</h2><ul>
+<li>22.235 GHz 那条谱线的峰值位置取自 ITU-R P.676 表；「它是气态自由分子谱线、与液态水的宽包两回事」是我的物理判断，Vollmer 与 Collie 等原文没有直接对比两者，「共振说的来源就是它」更只是我的猜想，没有文献支撑。</li>
+<li>15.76 GHz 处 0.57 mm、冰外推的 80–130 m、20→40°C 的 ε″ 11.4→6.1 三组数均为我按 Debye 模型自算，不是文献里现成的数字。算法我做了两项校验：用 2.45 GHz&#x2F;20°C 纯水（ε′78.2、ε″10.3）复算得 16.76 mm，与 Tang 表的 16.8 mm 相符；用 0°C&#x2F;10 GHz 算得 10717 dB&#x2F;m，与 Royer 那句「约 5000 dB&#x2F;m」在口径对齐后（场强 vs 功率，见下条）同量级。冰那一步的输入是 Westphal 冰川冰在 150–500 MHz 的实测损耗角，我按 Debye 高频尾部（ε″∝1&#x2F;f）外推到 2.45 GHz，得 80–130 m；一家工业加热厂商的公开表格在 −12°C 给 1100 cm（11 m），差一个数量级——该厂商表非一手文献，只作旁证。Royer 报告自己写明 150 MHz 以上冰的损耗角只有一个研究者的数据，且 Cumming(9.375 GHz) 与 Lamb(10 GHz) 的测量「显著不一致」，另外我把 −5°C 行按「150&#x2F;300&#x2F;500 MHz」列序读入（扫描版表头残缺，是按三列递减的量级判读的）。这个外推的误差棒很长。</li>
+<li>Chen 等人那组的 154 mm &#x2F; 6.6 mm 是我读到的正文原句（3000 MHz 端点）；该文另按 915 与 2450 MHz 给出随温度的曲线，我在检索摘要里见到「−20°C 2450 MHz 为 203.8 mm、0°C 为 7.4 mm」这样的对应值，但没有在抓到的正文里逐字确认，故正文只用 300&#x2F;3000 MHz 两个端点。</li>
+<li>「Royer 报告里 5000 dB&#x2F;m」我按场强衰减口径理解（该报告定义为 A&#x3D;8.686k″，k″ 为场衰减常数），换算成功率 1&#x2F;e 深度是 1.7 mm；若原意是功率口径，则为 0.87 mm。正文按场强口径陈述。</li>
+<li>「炉内频谱有数个宽峰、跨 2.40–2.50 GHz、峰的位置形状与数目随被加热物的摆放方向改变」——我读到的是 Baird（西德州 A&amp;M《Ask a Physicist》）对 Soltysiak, Celuch &amp; Erle, “Measured and simulated frequency spectra of the household microwave oven”, <em>IEEE MTT-S IMS Digest</em>, Baltimore, 5–10 June 2011, pp.1-4 的转述，以及该论文的检索页摘要，未读原文全文（付费）。正文没有使用这一条的数字。</li>
+<li>Atlantic City 1947 会议记录那段引文，原始出处标注为 <em>Documents of the International Radio Conference (Atlantic City, 1947)</em> Doc. No. 749 R-E, p.249（另见 Doc. No. 1-100, p.464），我是从 O’Brien 页与多处脚注转引读到，没有亲自翻到那一页扫描。</li>
+<li>O’Brien 的项目页面自述「尚未完成」，且我未直接看到 Docket 7858 的原件照片，只看到他的结论条目与扫描件缩略图。雷神「要 2600–2700、拿到 2400–2500」这条以他的档案照片为唯一来源。</li>
+<li>说明书上「每 2 分钟翻面静置」是常见写法，我没有核对某一具体型号的原文。</li>
+<li>「水在 2.45 GHz 吸收不够好所以能用」这一层，Vollmer 与 Tang 都是按穿透深度论证的；「厂家当年就明确知道这一点」只在 O’Brien 所摄雷神呈件（渗透深度实测为三条依据之一）里有支撑，属于设计文档级证据，不是同行评议材料。</li>
+</ul>
+</article>
+<div class="article-footer">
+    <section id="license">
+      <div class="header"><span>许可协议</span></div>
+      <div class="body"><p>本文采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">署名-非商业性使用-相同方式共享 4.0 国际</a> 许可协议，转载请注明出处。</p>
+</div>
+    </section>
+    
+
+</div>
+
+<div class="related-wrap" id="read-next"><section class="body"><div class="item" id="prev"></div><div class="item" id="next"><div class="note">较早文章</div><a href="/weizhi/feet-dont-look-on-stairs/">你的脚上楼时不看路</a></div></section></div>
+
+
+
+
+
+
+<footer class="page-footer footnote"><hr><div class="text"><p>本站由 <a href="/">LuoHaomin</a> 使用 <a target="_blank" rel="noopener" href="https://github.com/xaoxuu/hexo-theme-stellar/tree/1.33.1">Stellar 1.33.1</a> 主题创建。<br>本博客所有文章除特别声明外，均采用 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 许可协议，转载请注明出处。</p>
+</div></footer>
+<div class="main-mask" onclick="sidebar.dismiss()"></div></div><aside class="l_right">
+<div class="widgets">
+
+
+
+<widget class="widget-wrapper toc" id="data-toc" collapse="false"><div class="widget-header dis-select"><span class="name">本文目录</span><a class="cap-action" onclick="sidebar.toggleTOC()" ><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></a></div><div class="widget-body"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%B0%B4%E5%9C%A8%E5%BF%99%E7%9A%84%E4%B8%8D%E6%98%AF%E5%85%B1%E6%8C%AF"><span class="toc-text">水在忙的不是共振</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%90%B8%E6%94%B6%E5%BE%97%E5%A4%AA%E5%A5%BD%EF%BC%8C%E5%B0%B1%E7%83%A7%E4%B8%8D%E9%80%8F"><span class="toc-text">吸收得太好，就烧不透</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%82%A3-2450-%E5%88%B0%E5%BA%95%E6%80%8E%E4%B9%88%E6%9D%A5%E7%9A%84"><span class="toc-text">那 2450 到底怎么来的</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%B0%E6%8A%8A%E8%BF%99%E4%BB%B6%E4%BA%8B%E6%8E%A8%E5%88%B0%E6%9E%81%E7%AB%AF"><span class="toc-text">冰把这件事推到极端</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E9%A1%BA%E6%89%8B%E7%9A%84%E5%B0%8F%E8%B4%A6"><span class="toc-text">两个顺手的小账</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%81%9C%E4%B8%80%E4%B8%8B"><span class="toc-text">停一下</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9D%90%E6%96%99%E6%9D%A5%E6%BA%90"><span class="toc-text">材料来源</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%AA%E8%8E%B7%E7%A1%AE%E8%AE%A4%E7%9A%84%E9%83%A8%E5%88%86"><span class="toc-text">未获确认的部分</span></a></li></ol></div><div class="widget-footer"><a class="top" onclick="util.scrollTop()"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path stroke-linejoin="round" d="m9 15.5l3-3l3 3m-6-4l3-3l3 3"/><path d="M7 3.338A9.95 9.95 0 0 1 12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12c0-1.821.487-3.53 1.338-5"/></g></svg><span>回到顶部</span></a></div></widget>
+</div></aside><div class='float-panel'>
+  <button type='button' style='display:none' class='laptop-only rightbar-toggle mobile' onclick='sidebar.rightbar()'>
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg>
+  </button>
+  <button type='button' style='display:none' class='mobile-only leftbar-toggle mobile' onclick='sidebar.leftbar()'>
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 11c0-3.771 0-5.657 1.172-6.828C4.343 3 6.229 3 10 3h4c3.771 0 5.657 0 6.828 1.172C22 5.343 22 7.229 22 11v2c0 3.771 0 5.657-1.172 6.828C19.657 21 17.771 21 14 21h-4c-3.771 0-5.657 0-6.828-1.172C2 18.657 2 16.771 2 13z"/><path id="sep" stroke-linecap="round" d="M5.5 10h6m-5 4h4m4.5 7V3"/></g></svg>
+  </button>
+</div>
+</div><div class="scripts">
+
+
+<script type="text/javascript">
+  window.canonical = {"originalHost":null,"officialHosts":["localhost"],"encoded":""};
+  const ctx = {
+    date_suffix: {
+      just: `刚刚`,
+      min: `分钟前`,
+      hour: `小时前`,
+      day: `天前`,
+    },
+    root : `/`,
+    tag_plugins: {
+      chat: Object.assign({"api":"https://siteinfo.listentothewind.cn/api/v1"}),
+    }
+  };
+
+  // required plugins (only load if needs)
+  if (`local_search`) {
+    ctx.search = {};
+    ctx.search.service = `local_search`;
+    if (ctx.search.service == 'local_search') {
+      let service_obj = Object.assign({}, `{"field":"all","path":"/search.json","content":true,"skip_search":null,"sort":"-date"}`);
+      ctx.search[ctx.search.service] = service_obj;
+    }
+  }
+  const def = {
+    avatar: `https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/avatar/round/3442075.svg`,
+    cover: `https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/cover/76b86c0226ffd.svg`,
+    loading: `https://api.iconify.design/eos-icons:three-dots-loading.svg?color=%231cd0fd`,
+  };
+  const deps = {
+    jquery: `https://gcore.jsdelivr.net/npm/jquery@3.7/dist/jquery.min.js`,
+    marked: `https://gcore.jsdelivr.net/npm/marked@13.0/lib/marked.umd.min.js`,
+    lazyload: `/%5Bobject%20Object%5D`
+  }
+  
+
+</script>
+
+<script type="text/javascript">
+  
+  function RunItem() {
+    this.list = []; // 存放回调函数
+    this.start = () => {
+      for (var i = 0; i < this.list.length; i++) {
+        this.list[i].run();
+      }
+    };
+    this.push = (fn, name, setRequestAnimationFrame = true) => {
+      let myfn = fn
+      if (setRequestAnimationFrame) {
+        myfn = () => {
+          utils.requestAnimationFrame(fn)
+        }
+      }
+      var f = new Item(myfn, name);
+      this.list.push(f);
+    };
+    this.remove = (name) => {
+      for (let index = 0; index < this.list.length; index++) {
+        const e = this.list[index];
+        if (e.name == name) {
+          this.list.splice(index, 1);
+        }
+      }
+    }
+    // 构造一个可以run的对象
+    function Item(fn, name) {
+      // 函数名称
+      this.name = name || fn.name;
+      // run方法
+      this.run = () => {
+        try {
+          fn()
+        } catch (error) {
+          console.log(error);
+        }
+      };
+    }
+  }
+
+  const utils = {
+    // 懒加载 css https://github.com/filamentgroup/loadCSS
+    css: (href, before, media, attributes) => {
+      var doc = window.document;
+      var ss = doc.createElement("link");
+      var ref;
+      if (before) {
+        ref = before;
+      } else {
+        var refs = (doc.body || doc.getElementsByTagName("head")[0]).childNodes;
+        ref = refs[refs.length - 1];
+      }
+      var sheets = doc.styleSheets;
+      if (attributes) {
+        for (var attributeName in attributes) {
+          if (attributes.hasOwnProperty(attributeName)) {
+            ss.setAttribute(attributeName, attributes[attributeName]);
+          }
+        }
+      }
+      ss.rel = "stylesheet";
+      ss.href = href;
+      ss.media = "only x";
+      function ready(cb) {
+        if (doc.body) {
+          return cb();
+        }
+        setTimeout(function () {
+          ready(cb);
+        });
+      }
+      ready(function () {
+        ref.parentNode.insertBefore(ss, before ? ref : ref.nextSibling);
+      });
+      var onloadcssdefined = function (cb) {
+        var resolvedHref = ss.href;
+        var i = sheets.length;
+        while (i--) {
+          if (sheets[i].href === resolvedHref) {
+            return cb();
+          }
+        }
+        setTimeout(function () {
+          onloadcssdefined(cb);
+        });
+      };
+      function loadCB() {
+        if (ss.addEventListener) {
+          ss.removeEventListener("load", loadCB);
+        }
+        ss.media = media || "all";
+      }
+      if (ss.addEventListener) {
+        ss.addEventListener("load", loadCB);
+      }
+      ss.onloadcssdefined = onloadcssdefined;
+      onloadcssdefined(loadCB);
+      return ss;
+    },
+
+    js: (src, opt) => new Promise((resolve, reject) => {
+      var script = document.createElement('script');
+      if (src.startsWith('/')) {
+        src = ctx.root + src.substring(1);
+      }
+      script.src = src;
+      if (opt) {
+        for (let key of Object.keys(opt)) {
+          script[key] = opt[key]
+        }
+      } else {
+        // 默认异步，如果需要同步，第二个参数传入 {} 即可
+        script.async = true
+      }
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function () {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    }),
+
+    jq: (fn) => {
+      if (typeof jQuery === 'undefined') {
+        utils.js(deps.jquery).then(fn)
+      } else {
+        fn()
+      }
+    },
+
+    onLoading: (el) => {
+      if (el) {
+        $(el).append('<div class="loading-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path stroke-dasharray="60" stroke-dashoffset="60" stroke-opacity=".3" d="M12 3C16.9706 3 21 7.02944 21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3Z"><animate fill="freeze" attributeName="stroke-dashoffset" dur="1.3s" values="60;0"/></path><path stroke-dasharray="15" stroke-dashoffset="15" d="M12 3C16.9706 3 21 7.02944 21 12"><animate fill="freeze" attributeName="stroke-dashoffset" dur="0.3s" values="15;0"/><animateTransform attributeName="transform" dur="1.5s" repeatCount="indefinite" type="rotate" values="0 12 12;360 12 12"/></path></g></svg></div>');
+      }
+    },
+    onLoadSuccess: (el) => {
+      if (el) {
+        $(el).find('.loading-wrap').remove();
+      }
+    },
+    onLoadFailure: (el) => {
+      if (el) {
+        $(el).find('.loading-wrap svg').remove();
+        $(el).find('.loading-wrap').append('<svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path stroke-dasharray="60" stroke-dashoffset="60" d="M12 3L21 20H3L12 3Z"><animate fill="freeze" attributeName="stroke-dashoffset" dur="0.5s" values="60;0"/></path><path stroke-dasharray="6" stroke-dashoffset="6" d="M12 10V14"><animate fill="freeze" attributeName="stroke-dashoffset" begin="0.6s" dur="0.2s" values="6;0"/></path></g><circle cx="12" cy="17" r="1" fill="currentColor" fill-opacity="0"><animate fill="freeze" attributeName="fill-opacity" begin="0.8s" dur="0.4s" values="0;1"/></circle></svg>');
+        $(el).find('.loading-wrap').addClass('error');
+      }
+    },
+    request: (el, url, callback, onFailure) => {
+      const maxRetry = 3;
+      let retryCount = 0;
+
+      return new Promise((resolve, reject) => {
+        const load = () => {
+          utils.onLoading?.(el);
+
+          let timedOut = false;
+          const timeout = setTimeout(() => {
+            timedOut = true;
+            console.warn('[request] 超时:', url);
+
+            if (++retryCount >= maxRetry) {
+              utils.onLoadFailure?.(el);
+              onFailure?.();
+              reject('请求超时');
+            } else {
+              setTimeout(load, 1000);
+            }
+          }, 5000);
+
+          fetch(url).then(resp => {
+            if (timedOut) return;
+            clearTimeout(timeout);
+
+            if (!resp.ok) throw new Error('响应失败');
+            return resp;
+          }).then(data => {
+            if (timedOut) return;
+            utils.onLoadSuccess?.(el);
+            callback(data);
+            resolve(data);
+          }).catch(err => {
+            clearTimeout(timeout);
+            console.warn('[request] 错误:', err);
+
+            if (++retryCount >= maxRetry) {
+              utils.onLoadFailure?.(el);
+              onFailure?.();
+              reject(err);
+            } else {
+              setTimeout(load, 1000);
+            }
+          });
+        };
+
+        load();
+      });
+    },
+    requestWithoutLoading: (url, options = {}, maxRetry = 2, timeout = 5000) => {
+      return new Promise((resolve, reject) => {
+        let retryCount = 0;
+
+        const tryRequest = () => {
+          let timedOut = false;
+          const timer = setTimeout(() => {
+            timedOut = true;
+            if (++retryCount > maxRetry) reject('timeout');
+            else tryRequest();
+          }, timeout);
+
+          fetch(url, options)
+            .then(resp => {
+              clearTimeout(timer);
+              if (!resp.ok) throw new Error('bad response');
+              resolve(resp);
+            })
+            .catch(err => {
+              clearTimeout(timer);
+              if (++retryCount > maxRetry) reject(err);
+              else setTimeout(tryRequest, 500);
+            });
+        };
+
+        tryRequest();
+      });
+    },
+    /********************** requestAnimationFrame ********************************/
+    // 1、requestAnimationFrame 会把每一帧中的所有 DOM 操作集中起来，在一次重绘或回流中就完成，并且重绘或回流的时间间隔紧紧跟随浏览器的刷新频率，一般来说，这个频率为每秒60帧。
+    // 2、在隐藏或不可见的元素中，requestAnimationFrame 将不会进行重绘或回流，这当然就意味着更少的的 cpu，gpu 和内存使用量。
+    requestAnimationFrame: (fn) => {
+      if (!window.requestAnimationFrame) {
+        window.requestAnimationFrame = window.requestAnimationFrame || window.mozRequestAnimationFrame || window.webkitRequestAnimationFrame;
+      }
+      window.requestAnimationFrame(fn)
+    },
+    dark: {},
+  };
+
+  // utils.dark.mode 当前模式 dark or light
+  // utils.dark.toggle() 暗黑模式触发器
+  // utils.dark.push(callBack[,"callBackName"]) 传入触发器回调函数
+  utils.dark.method = {
+    toggle: new RunItem(),
+  };
+  utils.dark = Object.assign(utils.dark, {
+    push: utils.dark.method.toggle.push,
+  });
+</script>
+<script>
+  const sidebar = {
+    leftbar: () => {
+      if (l_body) {
+        l_body.toggleAttribute('leftbar');
+        l_body.removeAttribute('rightbar');
+      }
+    },
+    rightbar: () => {
+      if (l_body) {
+        l_body.toggleAttribute('rightbar');
+        l_body.removeAttribute('leftbar');
+      }
+    },
+    dismiss: () => {
+      if (l_body) {
+        l_body.removeAttribute('leftbar');
+        l_body.removeAttribute('rightbar');
+      }
+    },
+    toggleTOC: () => {
+      document.querySelector('#data-toc').classList.toggle('collapse');
+    }
+  }
+</script>
+<script type="text/javascript">
+  (() => {
+    const tagSwitchers = document.querySelectorAll('.tag-subtree.parent-tag > a > .tag-switcher-wrapper')
+    for (const tagSwitcher of tagSwitchers) {
+      tagSwitcher.addEventListener('click', (e) => {
+        const parent = e.target.closest('.tag-subtree.parent-tag')
+        parent.classList.toggle('expanded')
+        e.preventDefault()
+      })
+    }
+
+    // Get active tag from query string, then activate it.
+    const urlParams = new URLSearchParams(window.location.search)
+    const activeTag = urlParams.get('tag')
+    if (activeTag) {
+      let tag = document.querySelector(`.tag-subtree[data-tag="${activeTag}"]`)
+      if (tag) {
+        tag.querySelector('a').classList.add('active')
+        
+        while (tag) {
+          tag.classList.add('expanded')
+          tag = tag.parentElement.closest('.tag-subtree.parent-tag')
+        }
+      }
+    }
+  })()
+</script>
+
+<script async src="https://gcore.jsdelivr.net/npm/vanilla-lazyload@19.1/dist/lazyload.min.js"></script>
+<script>
+  // https://www.npmjs.com/package/vanilla-lazyload
+  // Set the options globally
+  // to make LazyLoad self-initialize
+  window.lazyLoadOptions = {
+    elements_selector: ".lazy",
+    callback_loaded: (el) => {
+      el.classList.add('loaded');
+      const wrapper = el.closest('.lazy-box');
+      const icon = wrapper?.querySelector('.lazy-icon');
+      if (icon) icon.remove();
+    }
+  };
+  // Listen to the initialization event
+  // and get the instance of LazyLoad
+  window.addEventListener(
+    "LazyLoad::Initialized",
+    function (event) {
+      window.lazyLoadInstance = event.detail.instance;
+    },
+    false
+  );
+  document.addEventListener('DOMContentLoaded', function () {
+    window.lazyLoadInstance?.update();
+  });
+
+  window.wrapLazyloadImages = (container) => {
+    if (typeof container === 'string') {
+      container = document.querySelector(container);
+    }
+    if (!container) return;
+    
+    const images = container.querySelectorAll('img');
+    images.forEach((img) => {
+      if (img.classList.contains('lazy')) return;
+
+      const src = img.getAttribute('src');
+      if (!src) return;
+
+      const wrapper = document.createElement('div');
+      wrapper.className = 'lazy-box';
+
+      const newImg = img.cloneNode();
+      newImg.removeAttribute('src');
+      newImg.setAttribute('data-src', src);
+      newImg.classList.add('lazy');
+
+      const icon = document.createElement('div');
+      icon.className = 'lazy-icon';
+      if (def.loading) {
+        icon.style.backgroundImage = `url("${def.loading}")`;
+      }
+
+      wrapper.appendChild(newImg);
+      wrapper.appendChild(icon);
+
+      img.replaceWith(wrapper);
+    });
+
+    // 通知 LazyLoad 更新
+    if (window.lazyLoadInstance?.update) {
+      window.lazyLoadInstance.update();
+    }
+  }
+  
+</script>
+
+<!-- required -->
+<script src="/js/main.js?v=1.33.1" defer></script>
+
+<script type="text/javascript">
+  const applyTheme = (theme) => {
+    if (theme === 'auto') {
+      document.documentElement.removeAttribute('data-theme')
+    } else {
+      document.documentElement.setAttribute('data-theme', theme)
+    }
+
+    // applyThemeToGiscus(theme)
+  }
+
+  // FIXME: 这会导致无法使用 preferred_color_scheme 以外的主题
+  const applyThemeToGiscus = (theme) => {
+    // theme = theme === 'auto' ? 'preferred_color_scheme' : theme
+    const cmt = document.getElementById('giscus')
+    if (cmt) {
+      // This works before giscus load.
+      cmt.setAttribute('data-theme', theme)
+    }
+
+    const iframe = document.querySelector('#comments > section.giscus > iframe')
+    if (iframe) {
+      // This works after giscus loaded.
+      const src = iframe.src
+      const newSrc = src.replace(/theme=[\w]+/, `theme=${theme}`)
+      iframe.src = newSrc
+    }
+  }
+
+  const switchTheme = () => {
+    // light -> dark -> auto -> light -> ...
+    const currentTheme = document.documentElement.getAttribute('data-theme')
+    let newTheme;
+    switch (currentTheme) {
+      case 'light':
+        newTheme = 'dark'
+        break
+      case 'dark':
+        newTheme = 'auto'
+        break
+      default:
+        newTheme = 'light'
+    }
+    applyTheme(newTheme)
+    window.localStorage.setItem('Stellar.theme', newTheme)
+    utils.dark.mode = newTheme === 'auto' ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : newTheme;
+    utils.dark.method.toggle.start();
+
+    const messages = {
+      light: `切换到浅色模式`,
+      dark: `切换到深色模式`,
+      auto: `切换到跟随系统配色`,
+    }
+    hud?.toast?.(messages[newTheme])
+  }
+
+  (() => {
+    // Apply user's preferred theme, if any.
+    const theme = window.localStorage.getItem('Stellar.theme')
+    if (theme !== null) {
+      applyTheme(theme)
+    } else {
+      utils.dark.mode = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    utils.dark.method.toggle.start();
+  })()
+</script>
+
+
+<!-- optional -->
+
+
+
+<script defer>
+  window.addEventListener('DOMContentLoaded', (event) => {
+    ctx.services = Object.assign({}, JSON.parse(`{"mdrender":{"js":"/js/services/mdrender.js"},"siteinfo":{"js":"/js/services/siteinfo.js","api":null},"ghinfo":{"js":"/js/services/ghinfo.js"},"rating":{"js":"/js/services/rating.js","api":"https://star-vote.xaox.cc/api/rating"},"vote":{"js":"/js/services/vote.js","api":"https://star-vote.xaox.cc/api/vote"},"sites":{"js":"/js/services/sites.js"},"friends":{"js":"/js/services/friends.js"},"friends_and_posts":{"js":"/js/services/friends_and_posts.js"},"timeline":{"js":"/js/services/timeline.js"},"fcircle":{"js":"/js/services/fcircle.js"},"weibo":{"js":"/js/services/weibo.js"},"memos":{"js":"/js/services/memos.js"},"voice":{"js":"/js/plugins/voice.js"},"video":{"js":"/js/plugins/video.js"},"download-file":{"js":"/js/plugins/download-file.js"},"twikoo":{"js":"/js/services/twikoo_latest_comment.js"},"waline":{"js":"/js/services/waline_latest_comment.js"},"artalk":{"js":"/js/services/artalk_latest_comment.js"},"giscus":{"js":"/js/services/giscus_latest_comment.js"},"contributors":{"edit_this_page":{"_posts/":null,"wiki/stellar/":"https://github.com/xaoxuu/hexo-theme-stellar-docs/blob/main/"},"js":"/js/services/contributors.js"}}`));
+    for (let id of Object.keys(ctx.services)) {
+      const js = ctx.services[id].js;
+      if (id == 'siteinfo') {
+        ctx.cardlinks = document.querySelectorAll('a.link-card[cardlink]');
+        if (ctx.cardlinks?.length > 0) {
+          utils.js(js, { defer: true }).then(function () {
+            setCardLink(ctx.cardlinks);
+          });
+        }
+      } else if (id == 'voice') {
+        ctx.voiceAudios = document.querySelectorAll('.voice>audio');
+        if (ctx.voiceAudios?.length > 0) {
+          utils.js(js, { defer: true }).then(function () {
+            createVoiceDom(ctx.voiceAudios);
+          });
+        }
+      } else if (id == 'video') {
+        ctx.videos = document.querySelectorAll('.video>video');
+        if (ctx.videos?.length > 0) {
+          utils.js(js, { defer: true }).then(function () {
+            videoEvents(ctx.videos);
+          });
+        }
+      } else if (id == 'download-file') {
+        ctx.files = document.querySelectorAll('.file');
+        if (ctx.files?.length > 0) {
+          utils.js(js, { defer: true }).then(function () {
+            downloadFileEvent(ctx.files);
+          });
+        }
+      } else {
+        const els = document.getElementsByClassName(`ds-${id}`);
+        if (els?.length > 0) {
+          utils.jq(() => {
+            if (id == 'timeline' || 'memos' || 'marked') {
+              utils.js(deps.marked).then(function () {
+                utils.js(js, { defer: true });
+              });
+            } else {
+              utils.js(js, { defer: true });
+            }
+          });
+        }
+      }
+    }
+
+    // chat iphone time
+    let phoneTimes = document.querySelectorAll('.chat .status-bar .time');
+
+    if (phoneTimes.length > 0) {
+      NowTime();
+      var date = new Date();
+      var sec = date.getSeconds();
+      var firstAdjustInterval = setInterval(firstAdjustTime, 1000 * (60 - sec));
+    }
+
+    function firstAdjustTime() {
+      NowTime();
+      clearInterval(firstAdjustInterval);
+      setInterval(NowTime, 1000 * 60);
+    }
+
+    function NowTime() {
+      for (let i = 0; i < phoneTimes.length; ++i) {
+        var timeSpan = phoneTimes[i];
+        var date = new Date();
+        var hour = date.getHours();
+        var min = date.getMinutes();
+        timeSpan.innerHTML = check(hour) + ":" + check(min);
+      }
+    };
+
+    function check(val) {
+      if (val < 10) {
+        return ("0" + val);
+      }
+      return (val);
+    }
+
+    // chat quote
+    const chat_quote_obverser = new IntersectionObserver((entries, observer) => {
+      entries.filter((entry) => { return entry.isIntersecting }).sort((a, b) => a.intersectionRect.y !== b.intersectionRect.y ? a.intersectionRect.y - b.intersectionRect.y : a.intersectionRect.x - b.intersectionRect.x).forEach((entry, index) => {
+          observer.unobserve(entry.target);
+          setTimeout(() => {
+            entry.target.classList.add('quote-blink');
+            setTimeout(() => {
+              entry.target.classList.remove('quote-blink');
+            }, 1000);
+          }, Math.max(100, 16) * (index + 1));
+        });
+    });
+
+    var chatQuotes = document.querySelectorAll(".chat .talk .quote");
+    chatQuotes.forEach((quote) => {
+      quote.addEventListener('click', function () {
+        var chatCellDom = document.getElementById("quote-" + quote.getAttribute("quotedCellTag"));
+        if (chatCellDom) {
+          var chatDiv = chatCellDom.parentElement;
+          var mid = chatDiv.clientHeight / 2;
+          var offsetTop = chatCellDom.offsetTop;
+          if (offsetTop > mid - chatCellDom.clientHeight / 2) {
+            chatDiv.scrollTo({
+              top: chatCellDom.offsetTop - mid + chatCellDom.clientHeight / 2,
+              behavior: "smooth"
+            });
+          } else {
+            chatDiv.scrollTo({
+              top: 0,
+              behavior: "smooth"
+            });
+          }
+          chat_quote_obverser.observe(chatCellDom);
+        }
+      });
+    });
+  });
+</script>
+
+<script>
+  window.addEventListener('DOMContentLoaded', (event) => {
+    ctx.search = {
+      path: `/search.json`,
+    }
+    utils.js('/js/search/local-search.js', { defer: true });
+  });
+</script><script>
+  window.FPConfig = {
+    delay: 0,
+    ignoreKeywords: [],
+    maxRPS: 5,
+    hoverDelay: 25
+  };
+</script>
+<script defer src="https://gcore.jsdelivr.net/npm/flying-pages@2/flying-pages.min.js"></script><script>
+  ctx.fancybox = {
+    selector: `.timenode p>img`,
+    css: `https://gcore.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css`,
+    js: `https://gcore.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js`
+  };
+  var selector = '[data-fancybox]:not(.error), .with-fancybox .atk-content img:not([atk-emoticon])';
+  if (ctx.fancybox.selector) {
+    selector += `, ${ctx.fancybox.selector}`
+  }
+  var needFancybox = document.querySelectorAll(selector).length !== 0;
+  if (!needFancybox) {
+    const memos = document.getElementsByClassName('ds-memos');
+    if (memos != undefined && memos.length > 0) {
+      needFancybox = true;
+    }
+    const fancybox = document.getElementsByClassName('with-fancybox');
+    if (fancybox != undefined && fancybox.length > 0) {
+      needFancybox = true;
+    }
+  }
+  if (needFancybox) {
+    utils.css(ctx.fancybox.css);
+    utils.js(ctx.fancybox.js, { defer: true }).then(function () {
+      Fancybox.bind(selector, {
+        hideScrollbar: false,
+        Thumbs: {
+          autoStart: false,
+        },
+        caption: (fancybox, slide) => {
+          return slide.triggerEl.alt || slide.triggerEl.dataset.caption || null
+        }
+      });
+    })
+  }
+</script>
+<script>
+  window.addEventListener('DOMContentLoaded', (event) => {
+    const swiper_api = document.getElementById('swiper-api');
+    if (swiper_api != undefined) {
+      utils.css(`https://unpkg.com/swiper@10.3/swiper-bundle.min.css`);
+      utils.js(`https://unpkg.com/swiper@10.3/swiper-bundle.min.js`, { defer: true }).then(function () {
+        const effect = swiper_api.getAttribute('effect') || '';
+        var swiper = new Swiper('.swiper#swiper-api', {
+          slidesPerView: 'auto',
+          spaceBetween: 8,
+          centeredSlides: true,
+          effect: effect,
+          rewind: true,
+          pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+          },
+          navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+          },
+        });
+      })
+    }
+  });
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    window.codeElements = document.querySelectorAll('.code');
+    if (window.codeElements.length > 0) {
+      ctx.copycode = {
+        default_text: `Copy`,
+        success_text: `Copied`,
+        toast: `复制成功`,
+      };
+      utils.js('/js/plugins/copycode.js');
+    }
+  });
+</script>
+
+
+<!-- inject -->
+
+</div></body></html>
