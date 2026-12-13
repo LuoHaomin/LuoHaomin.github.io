@@ -1,3 +1,4 @@
+https://luohaomin.github.io/observation/2026-12-13-0%E6%AC%A1/
 https://luohaomin.github.io/weizhi/qwerty-was-not-designed-to-slow-you/
 https://luohaomin.github.io/observation/2026-12-12-%E7%BB%9D%E5%AF%B9%E5%AE%89%E5%85%A8/
 https://luohaomin.github.io/weizhi/twenty-one-teeth-by-default/
@@ -63,8 +64,8 @@ https://luohaomin.github.io/wiki/psychotherapy/Ch08-%E6%A0%BC%E5%BC%8F%E5%A1%94%
 https://luohaomin.github.io/wiki/psychotherapy/Ch07-%E4%BB%A5%E4%BA%BA%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%96%97%E6%B3%95
 https://luohaomin.github.io/wiki/psychotherapy/Ch05-%E9%98%BF%E5%BE%B7%E5%8B%92%E7%96%97%E6%B3%95
 https://luohaomin.github.io/wiki/psychotherapy/Ch06-%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89%E7%96%97%E6%B3%95
-https://luohaomin.github.io/wiki/psychotherapy/Ch03-%E5%92%A8%E8%AF%A2%E5%AE%9E%E8%B7%B5%E4%B8%AD%E7%9A%84%E4%BC%A6%E7%90%86%E9%97%AE%E9%A2%98
 https://luohaomin.github.io/wiki/psychotherapy/Ch04-%E7%B2%BE%E7%A5%9E%E5%88%86%E6%9E%90%E7%96%97%E6%B3%95
+https://luohaomin.github.io/wiki/psychotherapy/Ch03-%E5%92%A8%E8%AF%A2%E5%AE%9E%E8%B7%B5%E4%B8%AD%E7%9A%84%E4%BC%A6%E7%90%86%E9%97%AE%E9%A2%98
 https://luohaomin.github.io/wiki/psychotherapy/Ch01-%E7%BB%AA%E8%AE%BA%E5%92%8C%E6%A6%82%E8%BF%B0
 https://luohaomin.github.io/wiki/psychotherapy/Ch02-%E5%92%A8%E8%AF%A2%E5%B8%88%E6%98%AF%E4%B8%AA%E4%BD%93%E4%B9%9F%E6%98%AF%E4%B8%93%E5%AE%B6
 https://luohaomin.github.io/wiki/psychotherapy/00-%E6%80%BB%E8%A7%88
@@ -105,8 +106,8 @@ https://luohaomin.github.io/wiki/ai/Ch3-4-%E6%90%9C%E7%B4%A2
 https://luohaomin.github.io/wiki/ai/Ch1-2-%E7%BB%AA%E8%AE%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93
 https://luohaomin.github.io/wiki/ai/AI-%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0%E5%90%88%E9%9B%86
 https://luohaomin.github.io/wiki/ai/00-%E6%80%BB%E8%A7%88
-https://luohaomin.github.io/wiki/TrickTrade/
 https://luohaomin.github.io/wiki/TrickTrade/getting-started
+https://luohaomin.github.io/wiki/TrickTrade/
 https://luohaomin.github.io/wiki/SoW/
 https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E7%AA%97%E5%8F%A3
 https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E9%9F%B3%E9%A2%91
@@ -128,8 +129,8 @@ https://luohaomin.github.io/wiki/BevyBook/ECS/%E8%B5%84%E6%BA%90%EF%BC%88Resourc
 https://luohaomin.github.io/wiki/BevyBook/ECS/%E7%BB%84%E4%BB%B6%EF%BC%88Components%EF%BC%89
 https://luohaomin.github.io/wiki/BevyBook/ECS/%E7%B3%BB%E7%BB%9F%EF%BC%88Systems%EF%BC%89
 https://luohaomin.github.io/wiki/BevyBook/ECS/%E7%B3%BB%E7%BB%9F%E8%B0%83%E5%BA%A6%EF%BC%88Schedule%E4%B8%8EApp%EF%BC%89
-https://luohaomin.github.io/wiki/BevyBook/ECS/%E7%8A%B6%E6%80%81%E7%AE%A1%E7%90%86%EF%BC%88State%EF%BC%89
 https://luohaomin.github.io/wiki/BevyBook/ECS/%E6%A0%B8%E5%BF%83%E7%BC%96%E7%A8%8B%E6%A1%86%E6%9E%B6%EF%BC%88ECS%EF%BC%89
+https://luohaomin.github.io/wiki/BevyBook/ECS/%E7%8A%B6%E6%80%81%E7%AE%A1%E7%90%86%EF%BC%88State%EF%BC%89
 https://luohaomin.github.io/wiki/BevyBook/ECS/%E6%9F%A5%E8%AF%A2%EF%BC%88Queries%EF%BC%89
 https://luohaomin.github.io/wiki/BevyBook/ECS/%E6%97%B6%E9%97%B4%E7%B3%BB%E7%BB%9F%EF%BC%88Time%EF%BC%89
 https://luohaomin.github.io/wiki/BevyBook/ECS/%E5%AE%9E%E4%BD%93%EF%BC%88Entities%EF%BC%89
@@ -137,8 +138,8 @@ https://luohaomin.github.io/wiki/BevyBook/ECS/%E5%91%BD%E4%BB%A4%EF%BC%88Command
 https://luohaomin.github.io/wiki/BevyBook/ECS/README
 https://luohaomin.github.io/wiki/BevyBook/ECS/ECS%E8%BF%9B%E9%98%B6
 https://luohaomin.github.io/wiki/BevyBook/Assets/%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86
-https://luohaomin.github.io/wiki/BevyBook/Assets/%E5%9C%BA%E6%99%AF%E7%B3%BB%E7%BB%9F%EF%BC%88Scene%EF%BC%89
 https://luohaomin.github.io/wiki/BevyBook/Assets/README
+https://luohaomin.github.io/wiki/BevyBook/Assets/%E5%9C%BA%E6%99%AF%E7%B3%BB%E7%BB%9F%EF%BC%88Scene%EF%BC%89
 https://luohaomin.github.io/wiki/BevyBook/Architecture/%E9%80%BB%E8%BE%91-%E6%B8%B2%E6%9F%93%E5%88%86%E7%A6%BB
 https://luohaomin.github.io/wiki/BevyBook/Architecture/plugin%E7%B3%BB%E7%BB%9F
 https://luohaomin.github.io/wiki/BevyBook/Architecture/%E4%BB%A3%E7%A0%81%E7%BB%84%E7%BB%87
@@ -179,7 +180,7 @@ https://luohaomin.github.io/tags/Hexo/
 https://luohaomin.github.io/tags/%E4%B8%BB%E9%A2%98/
 https://luohaomin.github.io/tags/%E6%95%99%E7%A8%8B/
 https://luohaomin.github.io/tags/%E5%A4%A7%E7%BA%B2/
-https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/
 https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/
-https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/
+https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/
 https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/
+https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/
