@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/observation/2026-12-14-%E4%BA%8C%E5%8D%81%E5%85%AC%E9%87%8C%E4%BB%A5%E5%86%85/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/weizhi/paper-that-folds-into-itself/</loc>
     
     <lastmod>2026-12-14</lastmod>
@@ -443,15 +452,6 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/QOC%20-%20Quantum%20On-Chip%20Training%20with%20Parameter%20Shift%20and%20Gradient%20Pruning</loc>
-    
-    <lastmod>2026-11-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://luohaomin.github.io/wiki/quantum/papers/Q-Pilot%20-%20Field%20Programmable%20Qubit%20Array%20Compilation%20with%20Flying%20Ancillas</loc>
     
     <lastmod>2026-11-20</lastmod>
@@ -461,7 +461,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/Neutral%20Atom%20Quantum%20Computing%20Hardware%EF%BC%9A%20Performance%20and%20End-User%20Perspective</loc>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/QOC%20-%20Quantum%20On-Chip%20Training%20with%20Parameter%20Shift%20and%20Gradient%20Pruning</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -471,6 +471,15 @@
   
   <url>
     <loc>https://luohaomin.github.io/wiki/quantum/papers/Logical%20quantum%20processor%20based%20on%20reconfigurable%20atom%20arrays</loc>
+    
+    <lastmod>2026-11-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/Neutral%20Atom%20Quantum%20Computing%20Hardware%EF%BC%9A%20Performance%20and%20End-User%20Perspective</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -587,7 +596,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch06-%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89%E7%96%97%E6%B3%95</loc>
+    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch05-%E9%98%BF%E5%BE%B7%E5%8B%92%E7%96%97%E6%B3%95</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -596,7 +605,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch05-%E9%98%BF%E5%BE%B7%E5%8B%92%E7%96%97%E6%B3%95</loc>
+    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch06-%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89%E7%96%97%E6%B3%95</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -983,7 +992,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/TrickTrade/</loc>
+    <loc>https://luohaomin.github.io/wiki/TrickTrade/getting-started</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -992,7 +1001,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/TrickTrade/getting-started</loc>
+    <loc>https://luohaomin.github.io/wiki/TrickTrade/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1037,7 +1046,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/README</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/LEARNING_PATH</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1046,7 +1055,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/LEARNING_PATH</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/README</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1641,14 +1650,14 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
+    <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
+    <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1657,14 +1666,14 @@
 
   
   <url>
-    <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
+    <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
+    <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
