@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/weizhi/the-hole-in-the-tab-is-for-the-gas/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/observation/2026-12-16-2027%E5%B9%B4x%E6%9C%88x%E6%97%A5/</loc>
     
     <lastmod>2026-12-16</lastmod>
@@ -1091,7 +1100,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/README</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Input/%E8%BE%93%E5%85%A5%E5%A4%84%E7%90%86</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1100,7 +1109,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Input/%E8%BE%93%E5%85%A5%E5%A4%84%E7%90%86</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/README</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1642,7 +1651,7 @@
 
   <url>
     <loc>https://luohaomin.github.io/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -1650,42 +1659,42 @@
   
   <url>
     <loc>https://luohaomin.github.io/tags/Hexo/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E4%B8%BB%E9%A2%98/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E6%95%99%E7%A8%8B/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E5%A4%A7%E7%BA%B2/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -1694,14 +1703,14 @@
   
   <url>
     <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
