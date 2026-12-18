@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/weizhi/hiding-a-rivet-took-a-patent/</loc>
+    
+    <lastmod>2026-12-18</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/observation/2026-12-17-%E6%8C%89%E5%BA%97%E8%AE%A1%E4%BB%B7/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -515,7 +524,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/Logical%20quantum%20processor%20based%20on%20reconfigurable%20atom%20arrays</loc>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/Neutral%20Atom%20Quantum%20Computing%20Hardware%EF%BC%9A%20Performance%20and%20End-User%20Perspective</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -524,7 +533,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/Neutral%20Atom%20Quantum%20Computing%20Hardware%EF%BC%9A%20Performance%20and%20End-User%20Perspective</loc>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/Logical%20quantum%20processor%20based%20on%20reconfigurable%20atom%20arrays</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1640,7 +1649,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%B8%BB%E9%A2%98-stellar/</loc>
+    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%BD%BF%E7%94%A8%E9%80%9F%E6%9F%A5%E8%A1%A8/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1649,7 +1658,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%BD%BF%E7%94%A8%E9%80%9F%E6%9F%A5%E8%A1%A8/</loc>
+    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%B8%BB%E9%A2%98-stellar/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1660,50 +1669,50 @@
 
   <url>
     <loc>https://luohaomin.github.io/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   
   <url>
+    <loc>https://luohaomin.github.io/tags/%E5%A4%A7%E7%BA%B2/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/tags/Hexo/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E4%B8%BB%E9%A2%98/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E6%95%99%E7%A8%8B/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://luohaomin.github.io/tags/%E5%A4%A7%E7%BA%B2/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -1712,14 +1721,14 @@
   
   <url>
     <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
