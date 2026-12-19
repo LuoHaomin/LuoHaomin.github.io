@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/observation/2026-12-19-5788%E5%92%8C5759/</loc>
+    
+    <lastmod>2026-12-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/weizhi/fifty-two-cards-counted-by-a-monk/</loc>
     
     <lastmod>2026-12-19</lastmod>
@@ -524,7 +533,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/Q-Pilot%20-%20Field%20Programmable%20Qubit%20Array%20Compilation%20with%20Flying%20Ancillas</loc>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/QOC%20-%20Quantum%20On-Chip%20Training%20with%20Parameter%20Shift%20and%20Gradient%20Pruning</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -533,7 +542,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/QOC%20-%20Quantum%20On-Chip%20Training%20with%20Parameter%20Shift%20and%20Gradient%20Pruning</loc>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/Q-Pilot%20-%20Field%20Programmable%20Qubit%20Array%20Compilation%20with%20Flying%20Ancillas</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -920,15 +929,6 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/ai/%E4%BD%9C%E4%B8%9A%E9%A2%98/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80-%E4%BD%9C%E4%B8%9A3</loc>
-    
-    <lastmod>2026-11-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://luohaomin.github.io/wiki/ai/%E4%BD%9C%E4%B8%9A%E9%A2%98/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80-%E4%BD%9C%E4%B8%9A2</loc>
     
     <lastmod>2026-11-20</lastmod>
@@ -938,7 +938,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/ai/%E4%BD%9C%E4%B8%9A%E9%A2%98/2021%E8%80%83%E8%AF%95</loc>
+    <loc>https://luohaomin.github.io/wiki/ai/%E4%BD%9C%E4%B8%9A%E9%A2%98/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80-%E4%BD%9C%E4%B8%9A3</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -948,6 +948,15 @@
   
   <url>
     <loc>https://luohaomin.github.io/wiki/ai/%E4%BD%9C%E4%B8%9A%E9%A2%98/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80-%E4%BD%9C%E4%B8%9A1</loc>
+    
+    <lastmod>2026-11-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://luohaomin.github.io/wiki/ai/%E4%BD%9C%E4%B8%9A%E9%A2%98/2021%E8%80%83%E8%AF%95</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1091,7 +1100,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E9%9F%B3%E9%A2%91</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E7%AA%97%E5%8F%A3</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1100,7 +1109,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E7%AA%97%E5%8F%A3</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E9%9F%B3%E9%A2%91</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1352,7 +1361,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Assets/README</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Assets/%E5%9C%BA%E6%99%AF%E7%B3%BB%E7%BB%9F%EF%BC%88Scene%EF%BC%89</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1361,7 +1370,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Assets/%E5%9C%BA%E6%99%AF%E7%B3%BB%E7%BB%9F%EF%BC%88Scene%EF%BC%89</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Assets/README</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1379,7 +1388,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Architecture/%E4%BB%A3%E7%A0%81%E7%BB%84%E7%BB%87</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Architecture/plugin%E7%B3%BB%E7%BB%9F</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1388,7 +1397,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Architecture/plugin%E7%B3%BB%E7%BB%9F</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Architecture/%E4%BB%A3%E7%A0%81%E7%BB%84%E7%BB%87</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1415,7 +1424,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Animation/%E5%8A%A8%E7%94%BB%E8%BF%9B%E9%98%B6</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Animation/%E5%8A%A8%E7%94%BB%E5%9F%BA%E7%A1%80</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1424,7 +1433,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Animation/%E5%8A%A8%E7%94%BB%E5%9F%BA%E7%A1%80</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Animation/%E5%8A%A8%E7%94%BB%E8%BF%9B%E9%98%B6</loc>
     
     <lastmod>2026-11-20</lastmod>
     
