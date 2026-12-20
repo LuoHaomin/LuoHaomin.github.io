@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/observation/2026-12-20-%E4%B8%89%E4%B8%AA%E6%95%B0%E5%AD%97%E4%B8%80%E6%9C%AC%E8%B4%A6/</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/weizhi/ice-needs-a-place-to-start/</loc>
     
     <lastmod>2026-12-20</lastmod>
@@ -686,7 +695,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch05-%E9%98%BF%E5%BE%B7%E5%8B%92%E7%96%97%E6%B3%95</loc>
+    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch06-%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89%E7%96%97%E6%B3%95</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -695,7 +704,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch06-%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89%E7%96%97%E6%B3%95</loc>
+    <loc>https://luohaomin.github.io/wiki/psychotherapy/Ch05-%E9%98%BF%E5%BE%B7%E5%8B%92%E7%96%97%E6%B3%95</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1082,7 +1091,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/TrickTrade/getting-started</loc>
+    <loc>https://luohaomin.github.io/wiki/TrickTrade/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1091,7 +1100,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/TrickTrade/</loc>
+    <loc>https://luohaomin.github.io/wiki/TrickTrade/getting-started</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1685,7 +1694,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%B8%BB%E9%A2%98-stellar/</loc>
+    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%BD%BF%E7%94%A8%E9%80%9F%E6%9F%A5%E8%A1%A8/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1694,7 +1703,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%BD%BF%E7%94%A8%E9%80%9F%E6%9F%A5%E8%A1%A8/</loc>
+    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%B8%BB%E9%A2%98-stellar/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1740,14 +1749,14 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
+    <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
+    <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1756,14 +1765,14 @@
 
   
   <url>
-    <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
+    <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
+    <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
