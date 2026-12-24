@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/observation/2026-12-24-8.61%E5%92%8C0.6N/</loc>
+    
+    <lastmod>2026-12-24</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/weizhi/smell-has-words-elsewhere/</loc>
     
     <lastmod>2026-12-24</lastmod>
@@ -1181,7 +1190,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E9%9F%B3%E9%A2%91</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E7%AA%97%E5%8F%A3</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1190,7 +1199,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E7%AA%97%E5%8F%A3</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E9%9F%B3%E9%A2%91</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1361,7 +1370,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/ECS/%E7%8A%B6%E6%80%81%E7%AE%A1%E7%90%86%EF%BC%88State%EF%BC%89</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/ECS/%E6%A0%B8%E5%BF%83%E7%BC%96%E7%A8%8B%E6%A1%86%E6%9E%B6%EF%BC%88ECS%EF%BC%89</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1370,7 +1379,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/ECS/%E6%A0%B8%E5%BF%83%E7%BC%96%E7%A8%8B%E6%A1%86%E6%9E%B6%EF%BC%88ECS%EF%BC%89</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/ECS/%E7%8A%B6%E6%80%81%E7%AE%A1%E7%90%86%EF%BC%88State%EF%BC%89</loc>
     
     <lastmod>2026-11-20</lastmod>
     
