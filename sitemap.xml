@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/observation/2026-12-31-%E7%AC%AC25%E4%B8%AA%E6%9C%88/</loc>
+    
+    <lastmod>2026-12-31</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/weizhi/cache-ttl-is-a-price-tag/</loc>
     
     <lastmod>2026-12-31</lastmod>
@@ -758,7 +767,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/Logical%20quantum%20processor%20based%20on%20reconfigurable%20atom%20arrays</loc>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/Neutral%20Atom%20Quantum%20Computing%20Hardware%EF%BC%9A%20Performance%20and%20End-User%20Perspective</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -767,7 +776,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/quantum/papers/Neutral%20Atom%20Quantum%20Computing%20Hardware%EF%BC%9A%20Performance%20and%20End-User%20Perspective</loc>
+    <loc>https://luohaomin.github.io/wiki/quantum/papers/Logical%20quantum%20processor%20based%20on%20reconfigurable%20atom%20arrays</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1307,7 +1316,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E9%9F%B3%E9%A2%91</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E7%AA%97%E5%8F%A3</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1316,7 +1325,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E7%AA%97%E5%8F%A3</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/UI_Audio_Window/%E9%9F%B3%E9%A2%91</loc>
     
     <lastmod>2026-11-20</lastmod>
     
