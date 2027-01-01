@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://luohaomin.github.io/observation/2027-01-01-2027%E5%87%8F18%E7%AD%89%E4%BA%8E2009/</loc>
+    
+    <lastmod>2027-01-01</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://luohaomin.github.io/weizhi/checkout-rack-kept-batteries/</loc>
     
     <lastmod>2027-01-01</lastmod>
@@ -1649,7 +1658,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Animation/%E5%8A%A8%E7%94%BB%E5%9F%BA%E7%A1%80</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Animation/%E5%8A%A8%E7%94%BB%E8%BF%9B%E9%98%B6</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1658,7 +1667,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/wiki/BevyBook/Animation/%E5%8A%A8%E7%94%BB%E8%BF%9B%E9%98%B6</loc>
+    <loc>https://luohaomin.github.io/wiki/BevyBook/Animation/%E5%8A%A8%E7%94%BB%E5%9F%BA%E7%A1%80</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1820,7 +1829,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/notes/Learn/%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6%E4%BC%98%E5%8C%96/MLSYS%E6%8E%A8%E7%90%86%E6%9C%8D%E5%8A%A1</loc>
+    <loc>https://luohaomin.github.io/notes/Learn/%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6%E4%BC%98%E5%8C%96/MLSYS%E7%BC%96%E7%A8%8B%E6%A1%86%E6%9E%B6</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1829,7 +1838,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/notes/Learn/%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6%E4%BC%98%E5%8C%96/MLSYS%E7%BC%96%E7%A8%8B%E6%A1%86%E6%9E%B6</loc>
+    <loc>https://luohaomin.github.io/notes/Learn/%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6%E4%BC%98%E5%8C%96/MLSYS%E6%8E%A8%E7%90%86%E6%9C%8D%E5%8A%A1</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1901,7 +1910,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%BD%BF%E7%94%A8%E9%80%9F%E6%9F%A5%E8%A1%A8/</loc>
+    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%B8%BB%E9%A2%98-stellar/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1910,7 +1919,7 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%B8%BB%E9%A2%98-stellar/</loc>
+    <loc>https://luohaomin.github.io/2025/10/12/Hexo%E4%BD%BF%E7%94%A8%E9%80%9F%E6%9F%A5%E8%A1%A8/</loc>
     
     <lastmod>2026-11-20</lastmod>
     
@@ -1956,14 +1965,14 @@
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
+    <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/tags/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
+    <loc>https://luohaomin.github.io/tags/%E8%A7%82%E5%AF%9F/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1972,14 +1981,14 @@
 
   
   <url>
-    <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
+    <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://luohaomin.github.io/categories/%E8%A7%81%E5%BE%AE%E7%9F%A5%E8%91%97/</loc>
+    <loc>https://luohaomin.github.io/categories/%E8%A7%82%E5%AF%9F/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
